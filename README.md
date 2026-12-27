@@ -148,7 +148,7 @@ Bug reports are welcome.
 
 ## Community
 
-Find opponents, report bugs and share combos on Discord: https://discord.gg/xm7nHJDyH
+Find opponents, report bugs and share combos on Discord: [https://discord.gg/RUeqNS5NPn]
 
 ## License and disclaimer
 
